@@ -1,6 +1,6 @@
 # Dockerfile para el servicio de scraping
 
-FROM python:3.11-slim
+FROM python:3.11-bullseye
 
 # Instalar dependencias del sistema para Chrome y ChromeDriver
 # Instalar dependencias del sistema y Chromium
